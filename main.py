@@ -3,6 +3,7 @@
 One warm bowl, one curled kitten, and a broth smell that lasted
 all evening. The line names her first, then gives the single
 scene that explains the name without any extra decoration.
+Revised after a first run to keep that one scene uncluttered.
 """
 
 import os
